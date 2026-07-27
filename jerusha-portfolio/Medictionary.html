@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Medictionary — A gamified microlearning app for medical terminology."
+    />
+    <title>Medictionary — Jerusha Gerard</title>
+
+    <link rel="stylesheet" href="case-study.css" />
+    <link rel="icon" href="data:," />
+  </head>
+
+  <body>
+<div class="progress-bar"></div>
+    <!-- HEADER (same as your other pages) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Go to homepage">
+          <img src="assets/JG logo.jpg" alt="Jerusha Gerard logo" class="brand-logo" />
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html#about">About</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="#contact">Contact</a>
+
+          <a class="pill" href="assets/cv.pdf" download>View CV</a>
+
+          <button
+            class="icon-btn"
+            id="themeToggle"
+            type="button"
+            aria-label="Toggle light and dark mode"
+            aria-pressed="false"
+            title="Toggle theme"
+          >
+            <span class="icon" aria-hidden="true">☾</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <div class="nav-divider"></div>
+
+    <main class="section">
+      <div class="container">
+
+        <!-- HERO (reuse existing Hairoscope hero classes for consistent styling) -->
+        <section
+          class="hairoscope-hero medictionary-hero"
+          style='background-image: url("assets/Medictionary/Med bg.png");'
+        >
+          <div class="hairoscope-hero-overlay med-hero-overlay fade-in">
+            <h1 class="hairoscope-title">Medictionary</h1>
+            <p class="hairoscope-subtitle">A gamified microlearning app for medical terminology</p>
+          </div>
+        </section>
+
+        <!-- OVERVIEW + CONSTRAINTS -->
+        <section class="hairoscope-intro">
+          <div class="container">
+            <div class="hairoscope-grid fade-in">
+              <div class="card hairoscope-box">
+                <h3>Overview</h3>
+                <p class="mute">
+                  Medictionary helps medical students learn and retain medical terminology through
+                  bite-sized lessons, recall quizzes, and spaced repetition. It's like a Duolingo, but for medical terminology!
+                </p>
+              </div>
+
+              <div class="card hairoscope-box">
+                <h3>Constraints</h3>
+                <p>My role: UX Designer</p>
+                <p>Duration: 10 weeks</p>
+                <p>Design approach: Lean UX</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MAIN CONTENT (keeps your centered readable width) -->
+        <section class="hairoscope-content">
+          <h3>Problem</h3>
+          <p>
+            Medical students often struggle to memorise large volumes of terminology.
+            Traditional study methods can feel repetitive, time-consuming, and hard to stick with.
+          </p>
+
+         
+          <p>
+            The challenge was to design an experience that makes revision feel lightweight and motivating, improves recall,
+            and supports consistent daily learning.
+          </p>
+
+          <h3>Research</h3>
+          <p class="muted">Research indicated that medical students experience high information load, time pressure, and difficulty
+retaining terminology. They prefer mobile, self-paced, and interactive learning tools.
+          </p>
+         <div class="insight-grid">
+  <div class="insight-box fade-in">
+    <h4>High information load</h4>
+    <p>Students struggle with memorising large volumes of medical terminology, especially under time pressure.</p>
+  </div>
+
+  <div class="insight-box fade-in">
+    <h4>Repetitive methods</h4>
+    <p>Traditional methods like rote learning feel repetitive and difficult to sustain.</p>
+  </div>
+
+  <div class="insight-box fade-in">
+    <h4>Mobile-first, low effort</h4>
+    <p>Users prefer mobile, self-paced learning that fits into short study sessions.</p>
+  </div>
+
+  <div class="insight-box fade-in">
+    <h4>Gamification works</h4>
+    <p>Gamification increases motivation, engagement, and consistency in learning.</p>
+  </div>
+
+  <div class="insight-box fade-in">
+    <h4>Localisation needed</h4>
+    <p>Medical education systems vary across countries, making it difficult to design a universal solution. This project focused on the UK medical system to ensure depth and relevance, while recognising the need for future localization. </p>
+  </div>
+</div>
+
+ 
+
+        
+<div class="primary-research-button fade-in">
+  <a
+    class="research-pdf-btn"
+    href="assets/Medictionary/primary research surveys.pdf"
+    target="_blank"
+    rel="noreferrer"
+  >
+    View survey questions (PDF)
+  </a>
+</div>
+
+
+
+
+<h3>Lean UX Canvas</h3>
+<!-- Lean UX canvas images -->
+    <div class="canvas-block">
+      <div class="canvas-grid fade-in">
+
+ <a class="canvas-item" href="assets/Medictionary/Early lean UX canvas.png" target="_blank" rel="noreferrer">
+          <div class="canvas-media">
+            <img class="canvas-img" src="assets/Medictionary/Early lean UX canvas.png" alt="Early Lean UX Canvas" loading="lazy" />
+          </div>
+          <span class="canvas-caption">Early Lean UX Canvas</span>
+        </a>
+
+        <a class="canvas-item" href="assets/Medictionary/Final lean UX Canvas.png" target="_blank" rel="noreferrer">
+          <div class="canvas-media">
+            <img class="canvas-img" src="assets/Medictionary/Final lean UX Canvas.png" alt="Final Lean UX Canvas" loading="lazy" />
+          </div>
+          <span class="canvas-caption">Final Lean UX Canvas</span>
+        </a>
+      </div>
+    </div>
+ 
+   
+
+          <h3>Assumptions & Hypotheses</h3>
+<p>Based on research findings, key assumptions were identified and prioritised based on their impact on learning outcomes and user engagement. These assumptions were then translated into testable hypotheses to guide design decisions.</p>
+<h4><b>Hypothesis 1:</b></h4><p> If medical terminology is delivered through gamified quizzes and microlearning modules, students will be more engaged and more likely to continue learning consistently.</p>
+<h4><b>Hypothesis 2:</b> </h4><p>If spaced repetition is integrated into the learning experience, students will retain terminology more effectively over time.</p>
+<h4><b>Hypothesis 3:</b></h4><p> If progress tracking and feedback systems are included, students will feel more motivated and develop stronger study habits.</p>
+<div class="assumptions-gallery fade-in">
+  <a
+    class="assumption-card"
+    href="assets/Medictionary/Business assumption prioritzation chart.png"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <div class="assumption-media">
+      <img
+        src="assets/Medictionary/Business assumption prioritization chart.png"
+        alt="Business Assumptions Prioritization chart"
+        loading="lazy"
+      />
+    </div>
+    <span class="assumption-label">Business Assumptions Prioritization chart</span>
+  </a>
+
+
+  <a
+    class="assumption-card"
+    href="assets/Medictionary/User assumption prioritization chart.png"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <div class="assumption-media">
+      <img
+        src="assets/Medictionary/User assumption prioritization chart.png"
+        alt="User assumptions prioritization chart"
+        loading="lazy"
+      />
+    </div>
+    <span class="assumption-label">User assumptions prioritization chart</span>
+  </a>
+</div>
+
+<div class="learningoscope-section-grid">
+
+  <!-- IDEATION -->
+  <div class="learningoscope-box section-box">
+    <h3>Ideation</h3>
+    <p class="muted">
+      Initial ideas were explored through rapid sketching and clustering using post-it notes.
+    </p>
+
+    <div class="canvas-block">
+      <div class="canvas-grid fade-in">
+        <a class="canvas-item" href="assets/Medictionary/Ideation.png" target="_blank">
+          <div class="canvas-media">
+            <img class="canvas-img" src="assets/Medictionary/Ideation.png" />
+          </div>
+          <span class="canvas-caption"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURE PRIORITIZATION -->
+  <div class="learningoscope-box section-box">
+    <h3>Feature Prioritization</h3>
+    <p class="muted">
+      Features were prioritised using the MoSCoW framework to define the MVP scope.
+    </p>
+
+    <div class="canvas-block">
+      <div class="canvas-grid fade-in">
+        <a class="canvas-item" href="assets/Medictionary/Moscow analysis.jpg" target="_blank">
+          <div class="canvas-media">
+            <img class="canvas-img" src="assets/Medictionary/Moscow analysis.jpg" />
+          </div>
+          <span class="canvas-caption"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+<h3> Usability testings & Learning</h3>
+<p>Usability testing sessions were conducted with participants using the interactive prototype. Users
+were asked to complete tasks such as scanning their learning, reviewing community content, setting
+routines, and interpreting progress reports.<p>
+<p><b>Key Learnings:</b> </p><p>- Users wanted before-and-after comparisons to better understand scan results.</p>
+<p>- Personalised product suggestions increased perceived value.</p>
+<p>- Clear explanations of AI insights improved confidence and trust.</p>
+<div class="primary-research-button">
+  <a
+    class="research-pdf-btn fade-in"
+    href="assets/Medictionary/usability test interview.pdf"
+    target="_blank"
+    rel="noreferrer"
+  >
+    View usability testing interview (PDF)
+  </a>
+</div>
+
+
+
+<section class="prototypes-section">
+  <div class="prototypes-content fade-in">
+
+    <h2>Prototypes</h2>
+<h4 class="muted">Design evolution from concept to final UI</h4>
+    <div class="slideshow-container">
+
+      <!-- Slide 1 -->
+      <div class="slide">
+        <a href="YOUR_FIGMA_LINK_LOFI" target="_blank">
+          <img src="assets/Medictionary/low fi.png" alt="Low fidelity prototype">
+        </a>
+        <p class="slide-caption">
+          Low Fidelity Wireframes – Focused on layout, structure and user flow
+        </p>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+          <img src="assets/Medictionary/Medictionary midfi.png" alt="Mid fidelity prototype">
+        </a>
+        <p class="slide-caption">
+          Mid Fidelity Wireframes– Improved usability, hierarchy and interactions
+        </p>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide">
+        <img src="assets/Medictionary/Medictionary hifi.png" alt="High fidelity prototype">
+        </a>
+        <p class="slide-caption">
+          High Fidelity Wireframes – Final UI with branding and validated user experience
+        </p>
+      </div>
+
+      <!-- Arrows -->
+      <button class="prev" onclick="changeSlide(-1)">❮</button>
+      <button class="next" onclick="changeSlide(1)">❯</button>
+
+    </div>
+
+    <!-- Dots -->
+    <div class="dots">
+      <span class="dot" onclick="goToSlide(0)"></span>
+      <span class="dot" onclick="goToSlide(1)"></span>
+      <span class="dot" onclick="goToSlide(2)"></span>
+    </div>
+
+  </div>
+</section>
+
+<h3>Final Outcome</h3>
+<p>The final MVP delivers a structured and engaging learning experience where medical students can build and retain terminology through gamified, bite-sized interactions. By combining microlearning, spaced repetition, and motivational design elements, Medictionary reduces cognitive overload and supports consistent daily learning.
+The outcome demonstrates how applying UX principles to education can transform a traditionally repetitive and overwhelming process into a more intuitive, engaging, and effective experience.
+</p>
+<p class="muted">
+Watch a short walkthrough of the Medictionary MVP in action.
+</p>
+
+<div class="final-outcome-cta fade-in">
+  <a href="YOUR_VIDEO_LINK_HERE" target="_blank" class="btn primary">
+    ▶ Watch MVP Demo
+  </a>
+</div>
+
+<h3>Reflection & next steps</h3>
+<p>This project reinforced the importance of balancing engagement with meaningful learning when designing gamified experiences.
+A key challenge was designing for different medical education systems, as terminology and curricula vary across countries. This project focused on the UK, but future iterations should explore localisation.
+Next steps include adaptive learning paths, deeper personalisation, and long-term testing to evaluate retention and sustained engagement.
+</p>
+    
+<div style="margin-top:24px;">
+      <a class="btn ghost" href="index.html#projects">← Back to Projects</a>
+    </div>
+  </section>
+</div>
+</main>
+
+
+
+
+    <!-- CONTACT (reuse your index contact if you want consistency) -->
+    <section id="contact" class="section">
+      <div class="container fade-in">
+        <div class="section-head">
+          <h2>Get In Touch</h2>
+          <p class="muted">Open to opportunities, collaboration, or a quick UX chat.</p>
+        </div>
+
+        <div class="grid contact-grid">
+          <div class="card">
+            <h3>Contact Me Directly</h3>
+
+            <form class="contact-form" action="https://formspree.io/f/mzdogldj" method="post">
+              <label>
+                Name
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+
+              <label>
+                Email
+                <input type="email" name="email" placeholder="Your email" required />
+              </label>
+
+              <label>
+                Message
+                <textarea name="message" rows="4" placeholder="Write your message here" required></textarea>
+              </label>
+
+              <div class="actions">
+                <button type="submit" class="btn primary">Send Message</button>
+                <a class="btn ghost" href="assets/cv.pdf" download>View CV</a>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3>Find Me Online</h3>
+            <p>These are the best places to view my work and connect.</p>
+
+            <div class="social-links">
+              <a href="https://linkedin.com/in/jerusha-gerard" target="_blank" class="btn ghost">LinkedIn</a>
+              <a href="https://www.behance.net/jerusharuth" target="_blank" class="btn ghost">Behance</a>
+            </div>
+          </div>
+        </div>
+
+        
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+      
+        </div>
+      </section>
+<footer class="site-footer">
+  <nav class="footer-nav">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+   
+    <a href="https://www.linkedin.com/in/jerusha-gerard" target="_blank">LinkedIn</a>
+  </nav>
+
+  <p class="muted">
+    © <span id="year"></span> Jerusha Gerard • UX Design 
+  </p>
+</footer>
+
+</body>
+</html>
